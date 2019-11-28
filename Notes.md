@@ -1,1 +1,0 @@
-This wiki serves as an archive of the reading club notes. To browse this wiki, please use the `README.md` file of the repository.
